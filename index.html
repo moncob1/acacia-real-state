@@ -543,6 +543,11 @@ footer .brand{font:700 .95rem var(--tech);letter-spacing:.3em;color:var(--cream)
 .meta .d{font-size:.92rem;color:rgba(233,220,192,.8)}.meta .lnk{font:500 .7rem var(--tech);letter-spacing:.18em;color:var(--copper);text-transform:uppercase}
 .meta .lnk:hover{color:var(--cream)}
 /* Disponibles pronto */
+.disp:has(.mensual) .disp-fecha{margin-bottom:12px}
+.mensual{font:400 .9rem/1.5 var(--sans);color:rgba(233,220,192,.85);margin:0 0 20px}
+.mensual .mensual-link{color:var(--cream);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:4px}
+.mensual .mensual-link:hover{text-decoration-color:var(--cream)}
+.meta .mensual{margin:0}
 #disponibles{padding-top:60px;padding-bottom:30px;scroll-margin-top:16px}
 .disp-grid{display:grid;grid-template-columns:1fr;gap:16px}
 .disp{display:flex;flex-direction:column;padding:28px 26px;transition:box-shadow .3s}
@@ -574,8 +579,8 @@ footer .brand{font:700 .95rem var(--tech);letter-spacing:.3em;color:var(--cream)
 <section id="disponibles" aria-labelledby="t-disp"><div class="wrap">
 <div class="head rv"><p class="kicker">Disponibilidad cercana</p><h2 id="t-disp">Disponibles pronto</h2><p>Elegí tu departamento y reservá directamente en Airbnb.</p></div>
 <div class="disp-grid">
-<article class="disp glass cut" data-hasta="2027-01-08"><span class="code">01</span><h3>VERDE RETREAT</h3><p class="disp-info">Monoambiente · hasta 2 personas<br>Soholoft · Las Mercedes · Asunción</p><p class="disp-fecha">Libre del 1 al 8 de enero de 2027</p><a class="btn btn-solid" href="https://www.airbnb.com/rooms/1625566661485539250" target="_blank" rel="noopener" aria-label="Reservar Verde Retreat en Airbnb (abre en una pestaña nueva)">Reservar en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></article>
-<article class="disp glass cut" data-hasta="2027-01-05"><span class="code">02</span><h3>AZUL</h3><p class="disp-info">Monoambiente · hasta 2 personas<br>Soholoft · Las Mercedes · Asunción</p><p class="disp-fecha">Libre del 2 al 5 de enero de 2027</p><a class="btn btn-solid" href="https://www.airbnb.com/rooms/1766111724747562767" target="_blank" rel="noopener" aria-label="Reservar Azul en Airbnb (abre en una pestaña nueva)">Reservar en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></article>
+<article class="disp glass cut" data-hasta="2027-01-08"><span class="code">01</span><h3>VERDE RETREAT</h3><p class="disp-info">Monoambiente · hasta 2 personas<br>Soholoft · Las Mercedes · Asunción</p><p class="disp-fecha">Libre del 1 al 8 de enero de 2027</p><p class="mensual"><a class="mensual-link" href="https://www.airbnb.com/rooms/1625566661485539250?utm_source=web&amp;utm_medium=tarjeta&amp;utm_campaign=mensual-verde" target="_blank" rel="noopener">Disponible por mes desde mediados de enero · descuento mensual incluido en Airbnb</a></p><a class="btn btn-solid" href="https://www.airbnb.com/rooms/1625566661485539250?utm_source=web&amp;utm_medium=tarjeta&amp;utm_campaign=mensual-verde" target="_blank" rel="noopener" aria-label="Reservar Verde Retreat en Airbnb (abre en una pestaña nueva)">Reservar en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></article>
+<article class="disp glass cut" data-hasta="2027-01-05"><span class="code">02</span><h3>AZUL</h3><p class="disp-info">Monoambiente · hasta 2 personas<br>Soholoft · Las Mercedes · Asunción</p><p class="disp-fecha">Libre del 2 al 5 de enero de 2027</p><p class="mensual"><a class="mensual-link" href="https://www.airbnb.com/rooms/1766111724747562767?utm_source=web&amp;utm_medium=tarjeta&amp;utm_campaign=mensual-azul" target="_blank" rel="noopener">Disponible por mes desde mediados de enero · descuento mensual incluido en Airbnb</a></p><a class="btn btn-solid" href="https://www.airbnb.com/rooms/1766111724747562767?utm_source=web&amp;utm_medium=tarjeta&amp;utm_campaign=mensual-azul" target="_blank" rel="noopener" aria-label="Reservar Azul en Airbnb (abre en una pestaña nueva)">Reservar en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></article>
 <article class="disp glass cut" data-hasta="2027-01-06"><span class="code">03</span><h3>OCRE</h3><p class="disp-info">1 dormitorio · hasta 4 personas<br>Soholoft · Las Mercedes · Asunción</p><p class="disp-fecha">Libre del 3 al 6 de enero de 2027</p><a class="btn btn-solid" href="https://www.airbnb.com/rooms/1684080790413128134" target="_blank" rel="noopener" aria-label="Reservar Ocre en Airbnb (abre en una pestaña nueva)">Reservar en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></article>
 <article class="disp glass cut" data-hasta="2027-01-31"><span class="code">04</span><h3>GRAFITO</h3><p class="disp-info">Monoambiente · hasta 2 personas<br>Soholoft · Las Mercedes · Asunción</p><p class="disp-fecha">Libre del 20 al 31 de enero de 2027</p><a class="btn btn-solid" href="https://www.airbnb.com/rooms/1846665877298349091" target="_blank" rel="noopener" aria-label="Reservar Grafito en Airbnb (abre en una pestaña nueva)">Reservar en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></article>
 </div></div></section>
@@ -653,7 +658,9 @@ el.innerHTML=`<h4 style="margin:0"><button class="trig" aria-expanded="false" ar
 <div class="panel" id="${id}" role="region" aria-labelledby="b${id}" hidden><div><div class="pbody"><div class="gal"><div class="ph"><img alt="" data-src="img/${d.i}"><i class="corner c1"></i><i class="corner c2"></i></div>${d.x?'<div class="th"></div>':''}</div>
 <div class="meta"><span class="k">${d.n?'SOHOLOFT · LAS MERCEDES':'DISPONIBLE EN AIRBNB'}</span><h5></h5><p class="d"></p>${d.f?'<div class="chips"></div>':''}<p class="l"></p>${d.pg?`<a class="lnk" href="revista/#p${d.pg}">Verlo en la revista →</a>`:''}<a class="btn btn-solid" target="_blank" rel="noopener">Ver en Airbnb <svg aria-hidden="true"><use href="#i-arr"/></svg></a></div></div></div></div>`;
 el.querySelector('strong').textContent=d.t;el.querySelector('.tt span').textContent=d.l;el.querySelector('.meta .l').textContent=d.l;el.querySelector('.meta h5').textContent=d.n||d.t;el.querySelector('.meta .d').textContent=d.d||'';if(d.f)d.f.forEach(t=>{const c=document.createElement('span');c.textContent=t;el.querySelector('.chips').append(c)});if(d.x)el.dataset.x=JSON.stringify(['../'+d.i].concat(d.x.map(v=>'u/'+v+'.webp')));
-el.querySelector('img').alt='Foto de '+d.t;el.querySelector('.meta a.btn').href=d.u;el.querySelector('.meta a.btn').setAttribute('aria-label','Ver '+d.t+' en Airbnb (abre en una pestaña nueva)');
+el.querySelector('img').alt='Foto de '+d.t;el.querySelector('.meta a.btn').href=d.u;
+const mensual=({'VERDE RETREAT':['1625566661485539250','mensual-verde'],'AZUL':['1766111724747562767','mensual-azul']})[d.n];
+if(mensual){const url=new URL(d.u);url.searchParams.set('utm_source','web');url.searchParams.set('utm_medium','tarjeta');url.searchParams.set('utm_campaign',mensual[1]);el.querySelector('.meta a.btn').href=url.href;const p=document.createElement('p');p.className='mensual';const a=document.createElement('a');a.className='mensual-link';a.href=url.href;a.target='_blank';a.rel='noopener';a.textContent='Disponible por mes desde mediados de enero · descuento mensual incluido en Airbnb';p.append(a);el.querySelector('.meta .d').after(p);}el.querySelector('.meta a.btn').setAttribute('aria-label','Ver '+d.t+' en Airbnb (abre en una pestaña nueva)');
 const grp=document.querySelector(`[data-g="${d.g}"]`);let box=grp;
 if(d.c){let sc=grp.querySelector(`[data-c="${d.c}"]`);
 if(!sc){const h=document.createElement('h4');h.className='capgrp rv';h.textContent=`Hasta ${d.c} personas`;sc=document.createElement('div');sc.className='list sub';sc.dataset.c=d.c;sc.setAttribute('role','group');sc.setAttribute('aria-label',`Hasta ${d.c} personas`);grp.append(h,sc)}
@@ -697,13 +704,14 @@ if(!/(^|\.)airbnb\.[a-z.]+$/.test(u.hostname))return;
 const m=u.pathname.match(/\/rooms\/(\d+)/);
 if(!m)return;
 try{
-if(typeof window.gtag==="function")window.gtag("event","click_airbnb",{
-departamento:nombres[m[1]]||m[1],
+if(typeof window.gtag==="function"){const datos={departamento:nombres[m[1]]||m[1],
 anuncio_id:m[1],
 ubicacion:a.closest("#disponibles")?"disponibles_pronto":"fichas",
 link_url:u.origin+u.pathname,
-transport_type:"beacon"
-});
+transport_type:"beacon"};
+const camp=u.searchParams.get("utm_campaign");
+if(camp)datos.campania=camp;
+window.gtag("event","click_airbnb",datos);}
 }catch(_){}
 }
 document.addEventListener("click",medir);
